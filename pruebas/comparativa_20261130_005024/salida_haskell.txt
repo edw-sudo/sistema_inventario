@@ -1,0 +1,319 @@
+﻿
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+========================================
+         RESUMEN DEL INVENTARIO
+========================================
+Total de productos: 5
+Total de unidades: 40
+Productos con stock bajo: 2
+Productos agotados: 1
+Productos con stock suficiente: 2
+Productos que requieren reposicion: 3
+Total de unidades a reponer: 9
+Valor total: S/ 169.40
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+PRODUCTOS REGISTRADOS
+P001 | Arroz | S/ 4.50 | Stock: 20 | Minimo: 5
+P002 | Azucar | S/ 3.80 | Stock: 3 | Minimo: 5
+P003 | Aceite | S/ 8.50 | Stock: 0 | Minimo: 4
+P004 | Leche | S/ 4.20 | Stock: 15 | Minimo: 5
+P005 | Fideos | S/ 2.50 | Stock: 2 | Minimo: 5
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+REGISTRAR PRODUCTO
+Codigo: Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: Operacion realizada correctamente.
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+REGISTRAR PRODUCTO
+Codigo: Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: Operacion realizada correctamente.
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+REGISTRAR PRODUCTO
+Codigo: Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: Error: El codigo ya existe
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+ACTUALIZAR EXISTENCIAS
+Codigo del producto: Cantidad positiva: ingreso.
+Cantidad negativa: retiro.
+Cantidad: Operacion realizada correctamente.
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+ACTUALIZAR EXISTENCIAS
+Codigo del producto: Cantidad positiva: ingreso.
+Cantidad negativa: retiro.
+Cantidad: Operacion realizada correctamente.
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+ACTUALIZAR EXISTENCIAS
+Codigo del producto: Cantidad positiva: ingreso.
+Cantidad negativa: retiro.
+Cantidad: Error: Stock insuficiente
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+ACTUALIZAR EXISTENCIAS
+Codigo del producto: Cantidad positiva: ingreso.
+Cantidad negativa: retiro.
+Cantidad: Error: Producto no encontrado
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+REGISTRAR PRODUCTO
+Codigo: Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: Datos ingresados invalidos.
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+REGISTRAR PRODUCTO
+Codigo: Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: Error: Datos del producto invalidos
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+PRODUCTOS CON STOCK BAJO
+P002 | Azucar | S/ 3.80 | Stock: 3 | Minimo: 5
+P005 | Fideos | S/ 2.50 | Stock: 2 | Minimo: 5
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+PRODUCTOS AGOTADOS
+P003 | Aceite | S/ 8.50 | Stock: 0 | Minimo: 4
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+Valor total: S/ 197.40
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+RECOMENDACIONES DE REPOSICION
+Azucar: 2 unidades
+Aceite: 4 unidades
+Fideos: 3 unidades
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: 
+========================================
+         RESUMEN DEL INVENTARIO
+========================================
+Total de productos: 7
+Total de unidades: 56
+Productos con stock bajo: 2
+Productos agotados: 1
+Productos con stock suficiente: 4
+Productos que requieren reposicion: 3
+Total de unidades a reponer: 9
+Valor total: S/ 197.40
+
+========================================
+    SISTEMA DE INVENTARIO - HASKELL
+========================================
+1. Consultar productos
+2. Registrar producto
+3. Actualizar existencias
+4. Consultar productos con stock bajo
+5. Consultar productos agotados
+6. Calcular valor del inventario
+7. Recomendar reposicion
+8. Mostrar resumen del inventario
+0. Salir
+
+Seleccione una opcion: Programa finalizado.

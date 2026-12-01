@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Lenguaje":  "Haskell",
+        "Productos":  7,
+        "Unidades":  56,
+        "StockBajo":  2,
+        "Agotados":  1,
+        "Suficientes":  4,
+        "Reposicion":  3,
+        "UnidadesReponer":  9,
+        "ValorTotal":  197.40,
+        "DatosCorrectos":  true,
+        "ResumenCorrecto":  true,
+        "ErroresControlados":  true,
+        "CodigoSalida":  0,
+        "Estado":  "PASS"
+    },
+    {
+        "Lenguaje":  "Prolog",
+        "Productos":  7,
+        "Unidades":  56,
+        "StockBajo":  2,
+        "Agotados":  1,
+        "Suficientes":  4,
+        "Reposicion":  3,
+        "UnidadesReponer":  9,
+        "ValorTotal":  197.40,
+        "DatosCorrectos":  true,
+        "ResumenCorrecto":  true,
+        "ErroresControlados":  true,
+        "CodigoSalida":  0,
+        "Estado":  "PASS"
+    },
+    {
+        "Lenguaje":  "Python",
+        "Productos":  7,
+        "Unidades":  56,
+        "StockBajo":  2,
+        "Agotados":  1,
+        "Suficientes":  4,
+        "Reposicion":  3,
+        "UnidadesReponer":  9,
+        "ValorTotal":  197.40,
+        "DatosCorrectos":  true,
+        "ResumenCorrecto":  true,
+        "ErroresControlados":  true,
+        "CodigoSalida":  0,
+        "Estado":  "PASS"
+    }
+]

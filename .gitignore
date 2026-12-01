@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Copias de respaldo
+*.bak
+*_original.py
+
+# Haskell
+*.hi
+*.o
+dist-newstyle/
+
+# Sistema
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Archivos comprimidos
+*.zip
+pruebas/comparativa_20261130_000036/

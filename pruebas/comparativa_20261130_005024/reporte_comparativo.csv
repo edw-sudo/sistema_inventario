@@ -1,0 +1,4 @@
+﻿"Lenguaje","Productos","Unidades","StockBajo","Agotados","Suficientes","Reposicion","UnidadesReponer","ValorTotal","DatosCorrectos","ResumenCorrecto","ErroresControlados","CodigoSalida","Estado"
+"Haskell","7","56","2","1","4","3","9","197.40","True","True","True","0","PASS"
+"Prolog","7","56","2","1","4","3","9","197.40","True","True","True","0","PASS"
+"Python","7","56","2","1","4","3","9","197.40","True","True","True","0","PASS"

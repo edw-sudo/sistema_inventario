@@ -1,0 +1,8 @@
+codigo,nombre,precio,stock_actual,stock_minimo
+P001,Arroz,4.50,21,5
+P002,Azucar,3.80,3,5
+P003,Aceite,8.50,0,4
+P004,Leche,4.20,15,5
+P005,Fideos,2.50,2,5
+P006,Pan,1.00,10,5
+P007,Agua,1.50,3,3

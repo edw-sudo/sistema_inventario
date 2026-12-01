@@ -1,0 +1,454 @@
+﻿
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     RESUMEN DEL INVENTARIO                     
+================================================================
+Inventario
+  Total de productos: 5
+  Total de unidades: 40
+
+Estado de las existencias
+  Productos con stock bajo: 2
+  Productos agotados: 1
+  Productos con stock suficiente: 2
+
+Reposicion
+  Productos que requieren reposicion: 3
+  Total de unidades a reponer: 9
+----------------------------------------------------------------
+  Valor total: S/ 169.40
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     PRODUCTOS REGISTRADOS                      
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P001    Arroz                S/ 4.50      20       5   Suficiente 
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P003    Aceite               S/ 8.50       0       4   Agotado    
+P004    Leche                S/ 4.20      15       5   Suficiente 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+----------------------------------------------------------------
+Productos listados: 5
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       REGISTRAR PRODUCTO                       
+================================================================
+Codigo (ejemplo P008): Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: [OK] Operacion realizada correctamente.
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       REGISTRAR PRODUCTO                       
+================================================================
+Codigo (ejemplo P008): Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: [OK] Operacion realizada correctamente.
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       REGISTRAR PRODUCTO                       
+================================================================
+Codigo (ejemplo P008): Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: [X] Error: El codigo ya existe
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     ACTUALIZAR EXISTENCIAS                     
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P001    Arroz                S/ 4.50      20       5   Suficiente 
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P003    Aceite               S/ 8.50       0       4   Agotado    
+P004    Leche                S/ 4.20      15       5   Suficiente 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+P006    Pan                  S/ 1.00      10       5   Suficiente 
+P007    Agua                 S/ 1.50       3       3   Suficiente 
+----------------------------------------------------------------
+Productos listados: 7
+
+Codigo del producto: Cantidad positiva: ingreso | Cantidad negativa: retiro
+Cantidad: [OK] Operacion realizada correctamente.
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     ACTUALIZAR EXISTENCIAS                     
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P001    Arroz                S/ 4.50      25       5   Suficiente 
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P003    Aceite               S/ 8.50       0       4   Agotado    
+P004    Leche                S/ 4.20      15       5   Suficiente 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+P006    Pan                  S/ 1.00      10       5   Suficiente 
+P007    Agua                 S/ 1.50       3       3   Suficiente 
+----------------------------------------------------------------
+Productos listados: 7
+
+Codigo del producto: Cantidad positiva: ingreso | Cantidad negativa: retiro
+Cantidad: [OK] Operacion realizada correctamente.
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     ACTUALIZAR EXISTENCIAS                     
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P001    Arroz                S/ 4.50      23       5   Suficiente 
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P003    Aceite               S/ 8.50       0       4   Agotado    
+P004    Leche                S/ 4.20      15       5   Suficiente 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+P006    Pan                  S/ 1.00      10       5   Suficiente 
+P007    Agua                 S/ 1.50       3       3   Suficiente 
+----------------------------------------------------------------
+Productos listados: 7
+
+Codigo del producto: Cantidad positiva: ingreso | Cantidad negativa: retiro
+Cantidad: [X] Error: Stock insuficiente
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     ACTUALIZAR EXISTENCIAS                     
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P001    Arroz                S/ 4.50      23       5   Suficiente 
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P003    Aceite               S/ 8.50       0       4   Agotado    
+P004    Leche                S/ 4.20      15       5   Suficiente 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+P006    Pan                  S/ 1.00      10       5   Suficiente 
+P007    Agua                 S/ 1.50       3       3   Suficiente 
+----------------------------------------------------------------
+Productos listados: 7
+
+Codigo del producto: Cantidad positiva: ingreso | Cantidad negativa: retiro
+Cantidad: [X] Error: Producto no encontrado
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       REGISTRAR PRODUCTO                       
+================================================================
+Codigo (ejemplo P008): Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: [X] Error: Precio invalido
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       REGISTRAR PRODUCTO                       
+================================================================
+Codigo (ejemplo P008): Nombre: Precio (ejemplo 4.50): Stock actual: Stock minimo: [X] Error: Stock actual invalido
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                    PRODUCTOS CON STOCK BAJO                    
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P002    Azucar               S/ 3.80       3       5   Stock bajo 
+P005    Fideos               S/ 2.50       2       5   Stock bajo 
+----------------------------------------------------------------
+Productos listados: 2
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                       PRODUCTOS AGOTADOS                       
+================================================================
+Codigo  Producto              Precio   Stock  Minimo   Estado     
+----------------------------------------------------------------
+P003    Aceite               S/ 8.50       0       4   Agotado    
+----------------------------------------------------------------
+Productos listados: 1
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                      VALOR DEL INVENTARIO                      
+================================================================
+Valor total: S/ 197.40
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                 RECOMENDACIONES DE REPOSICION                  
+================================================================
+Codigo  Producto             Stock  Minimo   A reponer
+----------------------------------------------------------------
+P002    Azucar                   3       5           2
+P003    Aceite                   0       4           4
+P005    Fideos                   2       5           3
+----------------------------------------------------------------
+Total de unidades a reponer:                         9
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: 
+================================================================
+                     RESUMEN DEL INVENTARIO                     
+================================================================
+Inventario
+  Total de productos: 7
+  Total de unidades: 56
+
+Estado de las existencias
+  Productos con stock bajo: 2
+  Productos agotados: 1
+  Productos con stock suficiente: 4
+
+Reposicion
+  Productos que requieren reposicion: 3
+  Total de unidades a reponer: 9
+----------------------------------------------------------------
+  Valor total: S/ 197.40
+
+================================================================
+                 SISTEMA DE INVENTARIO - PYTHON                 
+================================================================
+  CONSULTAS                         OPERACIONES
+  1. Consultar productos            2. Registrar producto
+  4. Productos con stock bajo       3. Actualizar existencias
+  5. Productos agotados
+
+  REPORTES
+  6. Valor del inventario
+  7. Recomendar reposicion
+  8. Resumen del inventario
+
+  0. Salir
+
+Seleccione una opcion: Programa finalizado.
